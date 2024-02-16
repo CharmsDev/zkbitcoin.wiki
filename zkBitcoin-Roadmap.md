@@ -1,5 +1,3 @@
-# zkBitcoin Roadmap
-
 ## Single-UTXO zkapps
 Align with the way things are in Bitcoin. Just as creating and spending multiple UTXOs by one transaction is normal in Bitcoin, the same should be normal in zkBitcoin. 
 
